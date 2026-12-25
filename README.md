@@ -1,47 +1,168 @@
-```markdown
+````markdown
+<div align="center">
+
 # 💻 Simple Social Media Application
 
-<p align="center">
-  <b>A Simple Offline Social Media Application Built with Python and SQLite</b>
-  <br><br>
-  A beginner-friendly project demonstrating user authentication, database management, and social media post functionality.
-</p>
+### A beginner-friendly offline social network built with Python & SQLite
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/Platform-Offline-lightgrey?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
 </p>
 
-## 📖 About The Project
+<p>
+  <b>Register. Log in. Post. Repeat.</b><br>
+  A compact Python project that demonstrates authentication, database design, and post management — all without the internet.
+</p>
 
-The **Simple Social Media Application** is a Python-based offline project developed to demonstrate the core functionalities of a basic social networking platform.
+<a href="https://github.com/Adarshmishra87/Simple-social-media-applicarion">
+  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-It allows users to register with automatically generated credentials, authenticate their accounts, create posts, and retrieve previously published posts using a local SQLite database.
+</div>
 
-This project focuses on strengthening fundamental programming skills, database connectivity, and backend development concepts.
+---
 
-## ✨ Key Features
+## 🌟 Why This Project Exists
 
-| Feature | Description |
-|---|---|
-| 👤 User Registration | Automatically generates user credentials. |
-| 🔐 User Login | Authenticates registered users. |
-| 🆔 Unique User ID | Generates user IDs using SQLite `AUTOINCREMENT`. |
-| 🔒 Password Hashing | Uses SHA-256 for password hashing. |
-| 📝 Create Posts | Allows users to publish text-based posts. |
-| 📚 View Posts | Retrieves and displays saved posts. |
-| 🗄️ Database Management | Stores user information and posts locally. |
-| ⚠️ Error Handling | Handles basic database errors. |
+Most social media apps hide their complexity behind sleek interfaces. This project strips that away.
+
+The **Simple Social Media Application** is a Python-powered, offline social platform designed to show how the core pieces fit together:
+
+- Users create accounts.
+- Credentials are hashed before storage.
+- Posts are saved to a local database.
+- Content is retrieved and displayed through a terminal interface.
+
+It is small enough to understand, but complete enough to teach real backend concepts.
+
+---
+
+## 📚 Table of Contents
+
+- [✨ Features](#-features)
+- [🛠️ Tech Stack](#️-tech-stack)
+- [🏗️ How It Works](#️-how-it-works)
+- [📁 Project Structure](#-project-structure)
+- [⚙️ Getting Started](#️-getting-started)
+- [📸 Application Preview](#-application-preview)
+- [🧠 What I Learned](#-what-i-learned)
+- [🚀 Roadmap](#-roadmap)
+- [🔐 Security Note](#-security-note)
+- [👨‍💻 Developer](#-developer)
+
+---
+
+## ✨ Features
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h3>👤</h3>
+      <b>User Registration</b><br>
+      <sub>Automatically generates user credentials.</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🔐</h3>
+      <b>User Login</b><br>
+      <sub>Authenticates registered users.</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🆔</h3>
+      <b>Unique User IDs</b><br>
+      <sub>Powered by SQLite AUTOINCREMENT.</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🔒</h3>
+      <b>Password Hashing</b><br>
+      <sub>Passwords are hashed with SHA-256.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <h3>📝</h3>
+      <b>Create Posts</b><br>
+      <sub>Publish text-based posts instantly.</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>📚</h3>
+      <b>View Posts</b><br>
+      <sub>Retrieve previously saved posts.</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🗄️</h3>
+      <b>Local Storage</b><br>
+      <sub>All data stays in a local SQLite database.</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>⚠️</h3>
+      <b>Error Handling</b><br>
+      <sub>Handles basic database errors gracefully.</sub>
+    </td>
+  </tr>
+</table>
+
+---
 
 ## 🛠️ Tech Stack
 
-- **Programming Language:** Python
-- **Database:** SQLite3
-- **Password Hashing:** `hashlib`
-- **Query Language:** SQL
-- **Code Editor:** Visual Studio Code
+<div align="center">
+
+| Technology | Purpose |
+|:---:|:---|
+| 🐍 **Python 3.x** | Core application logic |
+| 🗄️ **SQLite3** | Local database storage |
+| 🔒 **hashlib** | Password hashing with SHA-256 |
+| 📜 **SQL** | Database queries and table management |
+| 💻 **Visual Studio Code** | Development environment |
+
+</div>
+
+---
+
+## 🏗️ How It Works
+
+```text
+┌─────────────────┐
+│     main.py     │
+│  Application    │
+│    Entry Point  │
+└────────┬────────┘
+         │
+         ├──────────────┐
+         │              │
+         ▼              ▼
+┌─────────────────┐  ┌─────────────────┐
+│    auth.py      │  │    posts.py     │
+│  Register/Login │  │ Create/View     │
+│                 │  │ Posts           │
+└────────┬────────┘  └────────┬────────┘
+         │                    │
+         └─────────┬──────────┘
+                   ▼
+         ┌─────────────────┐
+         │   database.py   │
+         │  Tables & DB    │
+         │   Connection    │
+         └────────┬────────┘
+                  ▼
+         ┌─────────────────┐
+         │ social_media.db │
+         │   SQLite File   │
+         └─────────────────┘
+```
+
+The project is split into focused modules:
+
+- `main.py` controls the application flow.
+- `auth.py` handles registration and login.
+- `posts.py` manages post creation and retrieval.
+- `database.py` creates and connects to the database.
+- `error_handling.py` keeps database errors under control.
+
+---
 
 ## 📁 Project Structure
 
@@ -70,115 +191,141 @@ Simple-social-media-application/
     └── Project documentation
 ```
 
+---
+
 ## ⚙️ Getting Started
 
-Follow these instructions to run the application on your local machine.
-
-### Prerequisites
+### ✅ Prerequisites
 
 - Python 3.x installed
 - Visual Studio Code or another Python editor
-- SQLite3 (available through Python's standard library)
+- SQLite3, included with Python's standard library
 
-### Installation
+### 🚀 Installation
 
-#### Step 1: Clone the repository
+#### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Adarshmishra87/Simple-social-media-applicarion.git
 ```
 
-#### Step 2: Navigate to the project directory
+#### 2. Move into the project folder
 
 ```bash
 cd Simple-social-media-applicarion
 ```
 
-#### Step 3: Create the database
+#### 3. Create the database
 
 ```bash
 python database.py
 ```
 
-This creates the `social_media.db` file and the required database tables.
+This generates `social_media.db` and creates the required tables.
 
-#### Step 4: Run the application
+#### 4. Start the application
 
 ```bash
 python main.py
 ```
 
-Your application is now running locally through the Python terminal.
+The app runs directly in your terminal. No server, no browser, no internet required.
+
+---
 
 ## 📸 Application Preview
 
-Screenshots of the application will be displayed below.
+> Add your own screenshots inside a `screenshots/` folder to bring this section to life.
 
-### User Registration & Login
+### 👤 User Registration & Login
 
+![User Registration and Login](screenshots/registration-login.png)
 
+### 📝 Post Creation
 
-### Post Creation
+![Post Creation](screenshots/post-creation.png)
 
+### 📚 Post Retrieval
 
+![Post Retrieval](screenshots/post-retrieval.png)
 
-### Post Retrieval
-
-
-
-> Replace these example image paths with screenshots of your actual application. Create a folder named `screenshots` and add the corresponding images.
+---
 
 ## 🧠 What I Learned
 
-Developing this project helped me gain practical experience in:
+This project was built to turn textbook concepts into working code.
 
-- Writing modular Python programs.
-- Connecting Python with SQLite databases.
-- Designing and managing relational database tables.
-- Implementing user registration and authentication.
-- Performing SQL `INSERT` and `SELECT` operations.
-- Understanding password hashing.
-- Handling database errors and debugging.
-- Organizing a Python project into multiple modules.
+- 🧩 Writing modular Python programs
+- 🔌 Connecting Python with SQLite databases
+- 🗃️ Designing relational database tables
+- 🔐 Implementing registration and authentication
+- 📝 Performing SQL `INSERT` and `SELECT` operations
+- 🔒 Understanding password hashing
+- ⚠️ Handling database errors and debugging
+- 📂 Organizing a project into clean, reusable modules
 
-## 🚀 Future Improvements
+---
 
-I plan to expand this project with the following features:
+## 🚀 Roadmap
 
-- 🎨 Develop a graphical user interface.
-- 👤 Add user profile management.
-- ❤️ Implement likes and comments.
-- 🖼️ Support image sharing.
-- 👥 Add follow and unfollow functionality.
-- 🌐 Convert the offline application into an online web application using Flask.
-- 🔐 Implement stronger password security.
+| Status | Feature |
+|:---:|:---|
+| ✅ | User registration and login |
+| ✅ | Password hashing |
+| ✅ | Create and view posts |
+| ✅ | Local SQLite database |
+| 🔜 | Graphical user interface |
+| 🔜 | User profile management |
+| 🔜 | Likes and comments |
+| 🔜 | Image sharing |
+| 🔜 | Follow and unfollow system |
+| 🔜 | Flask-powered web version |
+| 🔜 | Stronger password security |
+
+---
 
 ## 🔐 Security Note
 
-This project uses SHA-256 for password hashing as a learning exercise. SHA-256 is not recommended for storing passwords in production applications. For real-world projects, use a dedicated password-hashing algorithm such as `bcrypt` or `argon2`.
+This project uses **SHA-256** for password hashing as a learning exercise.
+
+SHA-256 is **not recommended for production password storage**. Real-world applications should use dedicated password-hashing algorithms such as **bcrypt** or **argon2**, along with salting and secure configuration.
+
+---
 
 ## 👨‍💻 Developer
 
-<p>
-  <b>Adarsh Mishra</b>
-  <br>
-  Aspiring Python Developer
-  <br><br>
-  <a href="[https://github.com/Adarshmishra87](https://github.com/Adarshmishra87)">
-    <img src="[https://img.shields.io/badge/GitHub-Adarshmishra87-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Adarshmishra87-181717?style=for-the-badge&logo=github)" />
-  </a>
-</p>
+<div align="center">
 
-**Project Repository:**  
+### Adarsh Mishra
+
+**Aspiring Python Developer**
+
+<a href="https://github.com/Adarshmishra87">
+  <img src="https://img.shields.io/badge/GitHub-Adarshmishra87-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br><br>
+
+**Project Repository**  
 [Simple Social Media Application](https://github.com/Adarshmishra87/Simple-social-media-applicarion)
 
-***
+</div>
 
-<p align="center">
-  ⭐ If you like this project, consider giving it a star!
-  <br><br>
-  <b>Built with Python ❤️</b>
-  <br>
-  © 2026 Adarsh Mishra
-</p>
-```
+---
+
+<div align="center">
+
+### ⭐ Enjoyed this project?
+
+Give the repository a star — it means a lot.
+
+<br>
+
+<b>Built with Python ❤️</b>
+
+<br><br>
+
+© 2026 Adarsh Mishra
+
+</div>
+````
