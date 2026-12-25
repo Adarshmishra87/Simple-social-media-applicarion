@@ -1,156 +1,164 @@
 💻 Simple Social Media Application
 
 <p align="center">
-A Python-based offline social media application built using Python and SQLite3.
-<br>
-<b>Register • Login • Create Posts • View Posts</b>
+<b>A Simple Offline Social Media Application Built with Python and SQLite</b>
+<br><br>
+A beginner-friendly project demonstrating user authentication, database management, and social media post functionality.
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Database-SQLite3-blue?logo=sqlite&logoColor=white" alt="SQLite">
-<img src="https://img.shields.io/badge/Platform-Windows-lightgrey?logo=windows" alt="Windows">
-<img src="https://img.shields.io/badge/Project-Offline%20Application-success" alt="Offline Application">
-<img src="https://img.shields.io/badge/Status-Completed-brightgreen" alt="Completed">
+<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/Platform-Offline-lightgrey?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
 </p>
 
-📌 About The Project
+📖 About The Project
 
-Simple Social Media Application is an offline social media project developed using Python and SQLite3.
+The Simple Social Media Application is a Python-based offline project developed to demonstrate the core functionalities of a basic social networking platform.
 
-The application allows users to register, log in, create social media posts, and retrieve previously published posts through a local database.
+It allows users to register with automatically generated credentials, authenticate their accounts, create posts, and retrieve previously published posts using a local SQLite database.
 
-The main objective of this project is to understand the fundamentals of Python programming, database connectivity, user authentication, and CRUD operations.
+This project focuses on strengthening fundamental programming skills, database connectivity, and backend development concepts.
 
-✨ Features
-👤 User Registration – Automatically generates user credentials.
-🔐 User Authentication – Allows registered users to log in.
-🆔 Automatic User ID – Generates unique user IDs using SQLite.
-🔒 Password Hashing – Uses SHA-256 for password hashing.
-📝 Create Posts – Allows users to create and save posts.
-📖 View Posts – Retrieves and displays posts from the database.
-🗄️ Database Management – Stores user information and posts locally.
-⚠️ Error Handling – Handles basic database errors.
-🛠️ Technologies Used
-Technology	Purpose
-Python 3	Core programming language
-SQLite3	Local database management
-hashlib	Password hashing
-SQL	Database operations
-Visual Studio Code	Development environment
-📂 Project Structure
+✨ Key Features
+Feature	Description
+👤 User Registration	Automatically generates user credentials.
+🔐 User Login	Authenticates registered users.
+🆔 Unique User ID	Generates user IDs using SQLite AUTOINCREMENT.
+🔒 Password Hashing	Uses SHA-256 for password hashing.
+📝 Create Posts	Allows users to publish text-based posts.
+📚 View Posts	Retrieves and displays saved posts.
+🗄️ Database Management	Stores user information and posts locally.
+⚠️ Error Handling	Handles basic database errors.
+🛠️ Tech Stack
+Programming Language: Python
+Database: SQLite3
+Password Hashing: hashlib
+Query Language: SQL
+Code Editor: Visual Studio Code
+📁 Project Structure
 text
 Simple-social-media-applicarion/
 │
-├── database.py          # Creates the SQLite database
+├── database.py
+│   └── Database and table creation
 │
-├── auth.py              # User registration and login
+├── auth.py
+│   └── User registration and login
 │
-├── posts.py             # Create and retrieve posts
+├── posts.py
+│   └── Post creation and retrieval
 │
-├── error_handling.py    # Handles database errors
+├── error_handling.py
+│   └── Database error handling
 │
-├── main.py              # Main application file
+├── main.py
+│   └── Main application execution
 │
-├── social_media.db      # Local SQLite database (generated)
+├── social_media.db
+│   └── Local SQLite database (generated)
 │
-└── README.md            # Project documentation
+└── README.md
+    └── Project documentation
 
-⚙️ Installation and Setup
+⚙️ Getting Started
 
-Follow these steps to run the project on your local machine.
+Follow these instructions to run the application on your local machine.
 
-1. Clone the repository
+Prerequisites
+Python 3.x installed.
+Visual Studio Code or another Python editor.
+SQLite3 (available through Python's standard library).
+Installation
+
+Step 1: Clone the repository
+
 bash
 git clone https://github.com/Adarshmishra87/Simple-social-media-applicarion.git
 
-2. Navigate to the project directory
+
+Step 2: Navigate to the project directory
+
 bash
 cd Simple-social-media-applicarion
 
-3. Create the database
+
+Step 3: Create the database
+
 bash
 python database.py
 
 
-This creates the local SQLite database and the required tables.
+This creates the social_media.db file and the required database tables.
 
-4. Run the application
+Step 4: Run the application
+
 bash
 python main.py
 
 
-Requirements:
+Your application is now running locally through the Python terminal.
 
-Python 3.x
-SQLite3 (included with standard Python installations)
-Visual Studio Code or any Python-supported IDE
-📸 Application Screenshots
+📸 Application Preview
 
-Screenshots of the application will be added here to demonstrate its functionality.
+Screenshots of the application will be displayed below.
 
-1. User Registration and Login
+User Registration & Login
 
-<!-- Add your registration and login screenshot here -->
+!User Registration and Login
 
-!Registration and Login
-
-2. Post Creation
-
-<!-- Add your post creation screenshot here -->
+Post Creation
 
 !Post Creation
 
-3. Post Retrieval
-
-<!-- Add your posts display screenshot here -->
+Post Retrieval
 
 !Post Retrieval
 
-Note: Add your actual screenshots to a folder named screenshots in the project directory and use the same filenames shown above.
-🎯 Learning Outcomes
+Replace these example image paths with screenshots of your actual application. Create a folder named screenshots and add the corresponding images.
+🧠 What I Learned
 
-While developing this project, I gained practical experience in:
+Developing this project helped me gain practical experience in:
 
-Python programming and function implementation.
-SQLite database connectivity.
-Creating and managing database tables.
-SQL INSERT and SELECT operations.
-User registration and login authentication.
-Password hashing using SHA-256.
-Python modules and code organization.
-Exception handling and debugging.
-Database management and retrieval.
-🚀 Future Enhancements
+Writing modular Python programs.
+Connecting Python with SQLite databases.
+Designing and managing relational database tables.
+Implementing user registration and authentication.
+Performing SQL INSERT and SELECT operations.
+Understanding password hashing.
+Handling database errors and debugging.
+Organizing a Python project into multiple modules.
+🚀 Future Improvements
 
-I plan to improve this application by adding:
+I plan to expand this project with the following features:
 
-🎨 Graphical User Interface (GUI).
-👤 User profile management.
-❤️ Like and comment functionality.
-🖼️ Image-sharing functionality.
-👥 Follow and unfollow users.
-🌐 Online web application using Flask.
-🔐 Improved password security.
-👨‍💻 Author
+🎨 Develop a graphical user interface.
+👤 Add user profile management.
+❤️ Implement likes and comments.
+🖼️ Support image sharing.
+👥 Add follow and unfollow functionality.
+🌐 Convert the offline application into an online web application using Flask.
+🔐 Implement stronger password security.
+👨‍💻 Developer
 
-Adarsh Mishra
-
+<p>
+<b>Adarsh Mishra</b>
+<br>
 Aspiring Python Developer
+<br><br>
+<a href="https://github.com/Adarshmishra87">
+<img src="https://img.shields.io/badge/GitHub-Adarshmishra87-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
 
-GitHub: @Adarshmishra87
-Project Repository: Simple Social Media Application
-📄 Project Information
-Details	Information
-Project Name	Simple Social Media Application
-Language	Python
-Database	SQLite3
-Application Type	Offline
-Project Status	Completed
-Developer	Adarsh Mishra
+Project Repository:
+Simple Social Media Application
 
 <p align="center">
-⭐ If you find this project interesting, consider giving it a star!
+⭐ If you like this project, consider giving it a star!
+<br><br>
+<b>Built with Python ❤️</b>
 <br>
-<b>Thank you for visiting my project!</b>
+© 2026 Adarsh Mishra
 </p>
