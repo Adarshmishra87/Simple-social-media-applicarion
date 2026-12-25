@@ -299,7 +299,7 @@ Ideas and improvements are welcome.
 
 ## 📄 License
 
-Distributed under the **MIT License**. Add a `LICENSE` file to the repository to make this official.
+Distributed under the **MIT License**.
 
 ---
 
@@ -308,7 +308,7 @@ Distributed under the **MIT License**. Add a `LICENSE` file to the repository to
 ## 👨‍💻 Developer
 
 ### Adarsh Mishra
-**Aspiring Python Developer**
+**Python Developer**
 
 <a href="https://github.com/Adarshmishra87">
   <img src="https://img.shields.io/badge/GitHub-Adarshmishra87-181717?style=for-the-badge&logo=github&logoColor=white" />
