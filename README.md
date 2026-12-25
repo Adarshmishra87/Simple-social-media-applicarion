@@ -1,57 +1,66 @@
-````markdown
 <div align="center">
 
-# 💻 Simple Social Media Application
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,100:003B57&height=220&section=header&text=Simple%20Social%20Media&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Offline%20%E2%80%A2%20Python%20%E2%80%A2%20SQLite&descAlignY=60&descSize=20" width="100%" alt="Simple Social Media banner" />
 
-### A beginner-friendly offline social network built with Python & SQLite
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3776AB&center=true&vCenter=true&width=600&lines=Register.+Log+in.+Post.+Repeat.;Built+with+Python+%26+SQLite;100%25+Offline.+Zero+Dependencies." alt="Typing animation" />
+</a>
+
+<br><br>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/Platform-Offline-lightgrey?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Dependencies-None-brightgreen?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" />
 </p>
 
 <p>
-  <b>Register. Log in. Post. Repeat.</b><br>
-  A compact Python project that demonstrates authentication, database design, and post management — all without the internet.
+  <a href="#-quick-start"><b>Quick Start</b></a> •
+  <a href="#-features"><b>Features</b></a> •
+  <a href="#-architecture"><b>Architecture</b></a> •
+  <a href="#-demo"><b>Demo</b></a> •
+  <a href="#-roadmap"><b>Roadmap</b></a>
 </p>
-
-<a href="https://github.com/Adarshmishra87/Simple-social-media-applicarion">
-  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 
 </div>
 
 ---
 
-## 🌟 Why This Project Exists
+## 🌟 Overview
 
-Most social media apps hide their complexity behind sleek interfaces. This project strips that away.
+Most social apps hide their complexity behind polished interfaces. This project strips that away to show how a social platform really works under the hood.
 
-The **Simple Social Media Application** is a Python-powered, offline social platform designed to show how the core pieces fit together:
+**Simple Social Media Application** is a compact, terminal-based social network that covers the backend fundamentals:
 
-- Users create accounts.
-- Credentials are hashed before storage.
-- Posts are saved to a local database.
-- Content is retrieved and displayed through a terminal interface.
+- 🔐 **Authentication:** register and log in securely.
+- 🗄️ **Persistence:** every user and post lives in a local SQLite database.
+- 📝 **Content:** publish and read text posts.
+- 🧱 **Clean design:** small, focused modules that are easy to read and extend.
 
-It is small enough to understand, but complete enough to teach real backend concepts.
+> 💡 **Zero setup friction:** it uses only Python's standard library. No `pip install`, no server, no internet.
 
 ---
 
-## 📚 Table of Contents
+## ⚡ Quick Start
 
-- [✨ Features](#-features)
-- [🛠️ Tech Stack](#️-tech-stack)
-- [🏗️ How It Works](#️-how-it-works)
-- [📁 Project Structure](#-project-structure)
-- [⚙️ Getting Started](#️-getting-started)
-- [📸 Application Preview](#-application-preview)
-- [🧠 What I Learned](#-what-i-learned)
-- [🚀 Roadmap](#-roadmap)
-- [🔐 Security Note](#-security-note)
-- [👨‍💻 Developer](#-developer)
+```bash
+# 1. Clone
+git clone https://github.com/Adarshmishra87/Simple-social-media-applicarion.git
+
+# 2. Enter the project
+cd Simple-social-media-applicarion
+
+# 3. Create the database
+python database.py
+
+# 4. Launch the app
+python main.py
+```
+
+**Requirements:** Python 3.x. That's it. `sqlite3` and `hashlib` ship with Python.
 
 ---
 
@@ -60,107 +69,133 @@ It is small enough to understand, but complete enough to teach real backend conc
 <table>
   <tr>
     <td align="center" width="25%">
-      <h3>👤</h3>
-      <b>User Registration</b><br>
-      <sub>Automatically generates user credentials.</sub>
+      <h2>👤</h2>
+      <b>Registration</b><br>
+      <sub>Auto-generated credentials for new users</sub>
     </td>
     <td align="center" width="25%">
-      <h3>🔐</h3>
-      <b>User Login</b><br>
-      <sub>Authenticates registered users.</sub>
+      <h2>🔐</h2>
+      <b>Login</b><br>
+      <sub>Authenticates registered users</sub>
     </td>
     <td align="center" width="25%">
-      <h3>🆔</h3>
-      <b>Unique User IDs</b><br>
-      <sub>Powered by SQLite AUTOINCREMENT.</sub>
+      <h2>🆔</h2>
+      <b>Unique IDs</b><br>
+      <sub>SQLite <code>AUTOINCREMENT</code></sub>
     </td>
     <td align="center" width="25%">
-      <h3>🔒</h3>
-      <b>Password Hashing</b><br>
-      <sub>Passwords are hashed with SHA-256.</sub>
+      <h2>🔒</h2>
+      <b>Hashed Passwords</b><br>
+      <sub>SHA-256 via <code>hashlib</code></sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="25%">
-      <h3>📝</h3>
+    <td align="center">
+      <h2>📝</h2>
       <b>Create Posts</b><br>
-      <sub>Publish text-based posts instantly.</sub>
+      <sub>Publish text posts instantly</sub>
     </td>
-    <td align="center" width="25%">
-      <h3>📚</h3>
+    <td align="center">
+      <h2>📚</h2>
       <b>View Posts</b><br>
-      <sub>Retrieve previously saved posts.</sub>
+      <sub>Read previously saved posts</sub>
     </td>
-    <td align="center" width="25%">
-      <h3>🗄️</h3>
+    <td align="center">
+      <h2>🗄️</h2>
       <b>Local Storage</b><br>
-      <sub>All data stays in a local SQLite database.</sub>
+      <sub>Everything stays on your machine</sub>
     </td>
-    <td align="center" width="25%">
-      <h3>⚠️</h3>
+    <td align="center">
+      <h2>⚠️</h2>
       <b>Error Handling</b><br>
-      <sub>Handles basic database errors gracefully.</sub>
+      <sub>Graceful handling of database errors</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack
+## 🏗️ Architecture
 
-<div align="center">
+```mermaid
+flowchart TD
+    A([👤 User]) --> B[main.py<br/>Application entry point]
+    B --> C[auth.py<br/>Register & Login]
+    B --> D[posts.py<br/>Create & View Posts]
+    C --> E[database.py<br/>Connection & Tables]
+    D --> E
+    C -.-> F[error_handling.py]
+    D -.-> F
+    E --> G[(social_media.db<br/>SQLite)]
+```
 
-| Technology | Purpose |
-|:---:|:---|
-| 🐍 **Python 3.x** | Core application logic |
-| 🗄️ **SQLite3** | Local database storage |
-| 🔒 **hashlib** | Password hashing with SHA-256 |
-| 📜 **SQL** | Database queries and table management |
-| 💻 **Visual Studio Code** | Development environment |
+### 📦 Module Responsibilities
 
-</div>
+| Module | Role |
+|:---|:---|
+| `main.py` | Controls application flow and user interaction |
+| `auth.py` | Handles registration, login, and password hashing |
+| `posts.py` | Creates and retrieves posts |
+| `database.py` | Creates the database, tables, and connections |
+| `error_handling.py` | Centralizes database error handling |
+
+### 🗃️ Database Design
+
+The database stores two kinds of data: **users** and **posts**. Each post belongs to a user.
+
+```mermaid
+erDiagram
+    USERS ||--o{ POSTS : writes
+    USERS {
+        INTEGER user_id PK "AUTOINCREMENT"
+        TEXT username
+        TEXT password_hash "SHA-256"
+    }
+    POSTS {
+        INTEGER post_id PK
+        INTEGER user_id FK
+        TEXT content
+    }
+```
+
+> 📝 The diagram shows the conceptual design. Adjust column names to match your actual schema in `database.py`.
 
 ---
 
-## 🏗️ How It Works
+## 🎬 Demo
+
+> 🖼️ Add your screenshots to a `screenshots/` folder to activate this section.
+
+| 👤 Registration & Login | 📝 Post Creation | 📚 Post Retrieval |
+|:---:|:---:|:---:|
+| ![Registration and Login](screenshots/registration-login.png) | ![Post Creation](screenshots/post-creation.png) | ![Post Retrieval](screenshots/post-retrieval.png) |
+
+<details>
+<summary><b>💻 Example terminal session (illustrative)</b></summary>
 
 ```text
-┌─────────────────┐
-│     main.py     │
-│  Application    │
-│    Entry Point  │
-└────────┬────────┘
-         │
-         ├──────────────┐
-         │              │
-         ▼              ▼
-┌─────────────────┐  ┌─────────────────┐
-│    auth.py      │  │    posts.py     │
-│  Register/Login │  │ Create/View     │
-│                 │  │ Posts           │
-└────────┬────────┘  └────────┬────────┘
-         │                    │
-         └─────────┬──────────┘
-                   ▼
-         ┌─────────────────┐
-         │   database.py   │
-         │  Tables & DB    │
-         │   Connection    │
-         └────────┬────────┘
-                  ▼
-         ┌─────────────────┐
-         │ social_media.db │
-         │   SQLite File   │
-         └─────────────────┘
+=== Simple Social Media ===
+1. Register
+2. Login
+3. Exit
+
+Choose an option: 1
+Registration successful!
+Your User ID: 1
+
+Choose an option: 2
+Login successful. Welcome!
+
+1. Create Post
+2. View Posts
+3. Logout
+
+Choose an option: 1
+Write your post: Hello, world!
+Post published ✅
 ```
 
-The project is split into focused modules:
-
-- `main.py` controls the application flow.
-- `auth.py` handles registration and login.
-- `posts.py` manages post creation and retrieval.
-- `database.py` creates and connects to the database.
-- `error_handling.py` keeps database errors under control.
+</details>
 
 ---
 
@@ -169,135 +204,110 @@ The project is split into focused modules:
 ```text
 Simple-social-media-application/
 │
-├── database.py
-│   └── Database and table creation
-│
-├── auth.py
-│   └── User registration and login
-│
-├── posts.py
-│   └── Post creation and retrieval
-│
-├── error_handling.py
-│   └── Database error handling
-│
-├── main.py
-│   └── Main application execution
-│
-├── social_media.db
-│   └── Local SQLite database (generated)
-│
-└── README.md
-    └── Project documentation
+├── 📄 database.py         # Database and table creation
+├── 📄 auth.py             # User registration and login
+├── 📄 posts.py            # Post creation and retrieval
+├── 📄 error_handling.py   # Database error handling
+├── 📄 main.py             # Main application execution
+├── 🗄️ social_media.db     # Local SQLite database (generated by database.py)
+└── 📘 README.md           # Project documentation
 ```
-
----
-
-## ⚙️ Getting Started
-
-### ✅ Prerequisites
-
-- Python 3.x installed
-- Visual Studio Code or another Python editor
-- SQLite3, included with Python's standard library
-
-### 🚀 Installation
-
-#### 1. Clone the repository
-
-```bash
-git clone https://github.com/Adarshmishra87/Simple-social-media-applicarion.git
-```
-
-#### 2. Move into the project folder
-
-```bash
-cd Simple-social-media-applicarion
-```
-
-#### 3. Create the database
-
-```bash
-python database.py
-```
-
-This generates `social_media.db` and creates the required tables.
-
-#### 4. Start the application
-
-```bash
-python main.py
-```
-
-The app runs directly in your terminal. No server, no browser, no internet required.
-
----
-
-## 📸 Application Preview
-
-> Add your own screenshots inside a `screenshots/` folder to bring this section to life.
-
-### 👤 User Registration & Login
-
-![User Registration and Login](screenshots/registration-login.png)
-
-### 📝 Post Creation
-
-![Post Creation](screenshots/post-creation.png)
-
-### 📚 Post Retrieval
-
-![Post Retrieval](screenshots/post-retrieval.png)
 
 ---
 
 ## 🧠 What I Learned
 
-This project was built to turn textbook concepts into working code.
-
-- 🧩 Writing modular Python programs
-- 🔌 Connecting Python with SQLite databases
-- 🗃️ Designing relational database tables
-- 🔐 Implementing registration and authentication
-- 📝 Performing SQL `INSERT` and `SELECT` operations
-- 🔒 Understanding password hashing
-- ⚠️ Handling database errors and debugging
-- 📂 Organizing a project into clean, reusable modules
+| Skill | Hands-on Experience |
+|:---|:---|
+| 🧩 **Modular design** | Splitting a program into focused Python modules |
+| 🔌 **Database connectivity** | Connecting Python to SQLite |
+| 🗃️ **Relational design** | Designing and managing tables |
+| 🔐 **Authentication** | Building registration and login flows |
+| 📝 **SQL** | Writing `INSERT` and `SELECT` queries |
+| 🔒 **Security basics** | Understanding password hashing |
+| 🐞 **Debugging** | Handling database errors |
 
 ---
 
 ## 🚀 Roadmap
 
-| Status | Feature |
-|:---:|:---|
-| ✅ | User registration and login |
-| ✅ | Password hashing |
-| ✅ | Create and view posts |
-| ✅ | Local SQLite database |
-| 🔜 | Graphical user interface |
-| 🔜 | User profile management |
-| 🔜 | Likes and comments |
-| 🔜 | Image sharing |
-| 🔜 | Follow and unfollow system |
-| 🔜 | Flask-powered web version |
-| 🔜 | Stronger password security |
+- [x] User registration and login
+- [x] Password hashing
+- [x] Create and view posts
+- [x] Local SQLite database
+- [ ] 🎨 Graphical user interface
+- [ ] 👤 Profile management
+- [ ] ❤️ Likes and comments
+- [ ] 🖼️ Image sharing
+- [ ] 👥 Follow / unfollow
+- [ ] 🌐 Flask-powered web version
+- [ ] 🔐 Stronger password security (bcrypt / argon2)
 
 ---
 
 ## 🔐 Security Note
 
-This project uses **SHA-256** for password hashing as a learning exercise.
+> ⚠️ This project uses **SHA-256** for password hashing **as a learning exercise**.
 
-SHA-256 is **not recommended for production password storage**. Real-world applications should use dedicated password-hashing algorithms such as **bcrypt** or **argon2**, along with salting and secure configuration.
+SHA-256 is fast, which makes it a poor choice for storing passwords in production. Real applications should use a dedicated password-hashing algorithm such as **bcrypt** or **argon2**, with per-user salts.
 
 ---
 
-## 👨‍💻 Developer
+## 🛟 Troubleshooting
+
+<details>
+<summary><b>❓ <code>python</code> is not recognized</b></summary>
+
+Try `python3 main.py` instead, or confirm Python is installed and added to your PATH.
+
+</details>
+
+<details>
+<summary><b>❓ <code>no such table</code> error</b></summary>
+
+Run `python database.py` first to create the tables, then start `main.py`.
+
+</details>
+
+<details>
+<summary><b>❓ <code>database is locked</code> error</b></summary>
+
+Close any other program (such as a DB browser) that has `social_media.db` open.
+
+</details>
+
+<details>
+<summary><b>❓ File not found when running scripts</b></summary>
+
+Make sure you are inside the project folder (`cd Simple-social-media-applicarion`) before running the commands.
+
+</details>
+
+---
+
+## 🤝 Contributing
+
+Ideas and improvements are welcome.
+
+1. Fork the repository
+2. Create a branch: `git checkout -b feature/your-feature`
+3. Commit your changes: `git commit -m "Add your feature"`
+4. Push the branch: `git push origin feature/your-feature`
+5. Open a Pull Request
+
+---
+
+## 📄 License
+
+Distributed under the **MIT License**. Add a `LICENSE` file to the repository to make this official.
+
+---
 
 <div align="center">
 
-### Adarsh Mishra
+## 👨‍💻 Developer
 
+### Adarsh Mishra
 **Aspiring Python Developer**
 
 <a href="https://github.com/Adarshmishra87">
@@ -306,26 +316,15 @@ SHA-256 is **not recommended for production password storage**. Real-world appli
 
 <br><br>
 
-**Project Repository**  
-[Simple Social Media Application](https://github.com/Adarshmishra87/Simple-social-media-applicarion)
-
-</div>
-
----
-
-<div align="center">
-
 ### ⭐ Enjoyed this project?
-
-Give the repository a star — it means a lot.
+**Give it a star. It helps more than you think.**
 
 <br>
 
 <b>Built with Python ❤️</b>
 
-<br><br>
-
 © 2026 Adarsh Mishra
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003B57,100:3776AB&height=120&section=footer" width="100%" alt="Footer wave" />
+
 </div>
-````
